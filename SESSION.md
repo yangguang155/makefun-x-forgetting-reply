@@ -17,3 +17,7 @@ Winning text (verbatim, 160 characters):
 
 ## Usage
 Usage rows for this build session and its two blind-judge subagents are supplied with the transcript bundle (muse-usage.jsonl); token counts come from the harness usage record, not estimated.
+
+## Revision
+
+Editor revision after first commit and first bundle: re-ran `main.py`, verified the 160-character single sentence, no trailing newline, entry unchanged, re-bundled including this session.
